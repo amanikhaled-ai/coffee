@@ -1,0 +1,383 @@
+html {
+    background-color: #fff; 
+}
+
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: transparent;
+    z-index: 1000;
+    padding: 20px 20px; 
+    box-sizing: border-box; 
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo img {
+    width: 50px;
+}
+
+.list {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.list a {
+    color:rgba(91, 43, 1, 0.832); 
+    text-decoration: none;
+    font-weight: 600; 
+    font-size: 18px;
+    padding: 8px 15px;
+    border-radius: 20px;
+}
+
+.list a:hover {
+    background-color: rgba(213, 89, 23, 0.2);
+}
+
+.home {
+    height: 100vh; 
+    background-image: url(6c56657b55aaea8089125ed0b9eb9d57.jpg); 
+    background-size: cover; 
+    background-position: center;
+    position: relative; 
+}
+
+.home::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.4); 
+}
+
+.contact1 {
+    position: relative; 
+    z-index: 1; 
+    color: white;
+    width: 60%;
+    margin: auto;
+    padding-top: 200px; 
+    text-align: center;
+}
+
+.about {
+    display: flex;
+    gap: 60px;
+    align-items: center;
+    flex-direction: row;
+}
+
+.services{
+    display: flex;
+    gap: 60px;
+    align-items: center;
+    flex-direction: row-reverse;
+}
+
+.about img,.services img{
+    padding: 50px;
+    width: 300px;
+    object-fit: cover;
+}
+
+.about-text, .services-text {
+    text-align: center;
+    font-size: 30px;
+    font-family:serif;
+    padding: 10px;
+    color: #777;
+}
+
+.about h1, .services h1 {
+    color: black;
+}
+
+.types {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    padding: 40px;
+}
+
+.item {
+    display: flex;
+    flex-direction:column;
+    gap: 40px;
+    align-items: center;
+}
+
+.text {
+    writing-mode: horizontal-tb;
+    transform:none;
+    text-align: center;
+}
+
+.text h3 {
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.text p {
+    font-size: 14px;
+    color: #777;
+}
+
+.item img {
+    width: 350px;
+    height: 450px;
+    object-fit: cover;
+}
+
+.types1 h1{
+   color: black;
+   text-align: center;
+}
+
+.types1 p{
+    color: #777;
+    text-align: center;
+}
+
+.icons ul {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 0;
+    list-style: none;
+    
+}
+
+.icons ul li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    
+}
+
+.circle {
+    width: 50px;
+    height: 50px;
+    border: 2px solid #c49b63;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.circle i {
+    font-size: 24px;
+    color: #c49b63;
+}
+
+.text p {
+    margin: 0;
+    font-size: 20px;
+    color: #333;
+    font-family:'Times New Roman', Times, serif;
+}
+.about-text p{
+    font-size: 20px;
+        font-family:'Times New Roman', Times, serif;
+        color: #b1aeae;
+        line-height: 1.6;
+        text-align: justify;
+
+}
+.services-text p{
+     font-size: 20px;
+        font-family:'Times New Roman', Times, serif;
+        color: #867f7f;
+        line-height: 1.6;
+        text-align: justify;
+
+}
+
+.contact {
+    text-align: center;
+    padding: 80px 20px;
+    background-color: #fff; 
+    color: white;
+}
+
+.contact h1 {
+    color: black;
+    font-size: 50px;
+    margin-bottom: 10px;
+}
+
+.contact p {
+    color: #777;
+    margin-bottom: 40px;
+    font-size: 20px;
+}
+
+.contact-icons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.icon {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: #181818;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+    color: white;
+    transition: 0.3s;
+    text-decoration: none;
+}
+
+.icon:hover {
+    transform: scale(1.1);
+}
+
+.whatsapp:hover {
+    background-color: #25D366;
+}
+
+.facebook:hover {
+    background-color: #1877F2;
+}
+
+.instagram:hover {
+    background: linear-gradient(45deg, #feda75, #d62976, #962fbf);
+}
+
+.phone:hover {
+    background-color: #c49b63;
+}
+
+
+/* =========================
+   RESPONSIVE DESIGN
+   ========================= */
+
+/* Tablets */
+@media (max-width: 1024px) {
+
+    .about,
+    .services {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .about img,
+    .services img {
+        width: 80%;
+        padding: 20px;
+    }
+
+    .types {
+        flex-wrap: wrap;
+        gap: 30px;
+    }
+
+    .item img {
+        width: 280px;
+        height: 380px;
+    }
+
+    .contact1 {
+        width: 80%;
+        padding-top: 150px;
+    }
+}
+
+
+/* Mobile */
+@media (max-width: 768px) {
+
+    .list {
+        gap: 10px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .list a {
+        font-size: 14px;
+        padding: 6px 10px;
+    }
+
+    .contact1 h1 {
+        font-size: 28px;
+    }
+
+    .contact1 h2 {
+        font-size: 20px;
+    }
+
+    .about-text,
+    .services-text {
+        font-size: 22px;
+    }
+
+    .types {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .item img {
+        width: 90%;
+        height: auto;
+    }
+
+    .contact h1 {
+        font-size: 35px;
+    }
+
+    .contact p {
+        font-size: 16px;
+    }
+}
+
+
+/* Small mobile */
+@media (max-width: 480px) {
+
+    .navbar {
+        padding: 10px;
+    }
+
+    .logo img {
+        width: 40px;
+    }
+
+    .list a {
+        font-size: 12px;
+        padding: 5px 8px;
+    }
+
+    .contact1 {
+        padding-top: 120px;
+        width: 90%;
+    }
+
+    .about-text p,
+    .services-text p {
+        font-size: 16px;
+    }
+
+    .circle {
+        width: 40px;
+        height: 40px;
+    }
+
+    .circle i {
+        font-size: 18px;
+    }
+}
